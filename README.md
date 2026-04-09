@@ -57,7 +57,7 @@ Setup is extremely fast. In a few seconds, you can paste your MCP server URL int
 
 3\. Is there a cost to start using MCP?
 
-Two Minute Reports MCP is available at no additional cost for all existing TMR users. You can begin instantly using our setup steps for Claude.
+Two Minute Reports MCP is available at no additional cost for all TMR users. You can begin instantly using our setup steps for Claude.
 
 4\. What should I do if I run into connection issues?
 
